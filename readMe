@@ -1,0 +1,114 @@
+src/test/java/com/algo/graphs/
+ ├── NumberOfIslandsTest.java
+ ├── TravelingSalesmanTest.java
+ ├── ConnectedCitiesShortestPathTest.java
+ ├── TopologicalSortTest.java (optional if you want)
+ └── BipartiteCheckTest.java (optional if you want)
+ 
+ graphs/
+ ├── TopologicalSort.java
+ ├── DetectCycleDirected.java
+ ├── NumberOfIslands.java
+ ├── ShortestPathUnweighted.java
+ ├── BipartiteCheck.java
+ ├── TravelingSalesman.java
+ └── ConnectedCitiesShortestPath.java
+ 
+src/main/java/com/algo/graphs/TravelingSalesman.java
+This is the DP + Bitmask solution:
+
+
+Works for up to ~20 cities
+
+Clean and interview‑ready
+
+src/main/java/com/algo/graphs/ConnectedCitiesShortestPath.java
+This is a clean Dijkstra implementation:
+
+Works for weighted graphs
+
+Uses adjacency list
+
+Returns shortest distance from a source city to all others
+
+algorithms-java25/
+├── pom.xml
+└── src/
+    ├── main/
+    │   └── java/
+    │       └── com/
+    │           └── algo/
+    │               ├── Main.java
+    │               ├── TwoSum.java
+    │               ├── MaxSubarray.java
+    │               ├── MergeIntervals.java
+    │               ├── MinRotatedArray.java
+    │               ├── TrappingRainwater.java
+    │               ├── ThreeSum.java
+    │               ├── ProductExceptSelf.java
+    │               ├── ContainerWithMostWater.java
+    │               ├── RemoveDuplicatesSorted.java
+    │               ├── RotateArray.java
+    │               ├── AnagramCheck.java
+    │               ├── LongestSubstringNoRepeat.java
+    │               ├── LongestPalindromicSubstring.java
+    │               ├── ReverseWords.java
+    │               ├── Atoi.java
+    │               ├── ValidPalindrome.java
+    │               ├── CountAndSay.java
+    │               ├── GroupAnagrams.java
+    │               ├── LongestCommonPrefix.java
+    │               ├── StringCompression.java
+    │               ├── ListNode.java
+    │               ├── ReverseLinkedList.java
+    │               ├── DetectCycle.java
+    │               ├── MergeTwoSortedLists.java
+    │               ├── MiddleOfLinkedList.java
+    │               ├── RemoveNthFromEnd.java
+    │               ├── InfixToPostfix.java
+    │               ├── NextGreaterElement.java
+    │               ├── MinStack.java
+    │               ├── LargestRectangleHistogram.java
+    │               ├── ReverseFirstKQueue.java
+    │               ├── TreeNode.java
+    │               ├── LevelOrderTraversal.java
+    │               ├── MirrorTrees.java
+    │               ├── LowestCommonAncestorBST.java
+    │               ├── SerializeDeserializeBinaryTree.java
+    │               ├── ValidateBST.java
+    │               ├── TopologicalSort.java
+    │               ├── DetectCycleDirected.java
+    │               ├── NumberOfIslands.java
+    │               ├── ShortestPathUnweighted.java
+    │               ├── BipartiteCheck.java
+    │               ├── TravelingSalesman.java
+    │               ├── ConnectedCitiesShortestPath.java
+    │               ├── Knapsack01.java
+    │               ├── LongestIncreasingSubsequence.java
+    │               ├── CoinChangeMinCoins.java
+    │               ├── WordBreak.java
+    │               ├── ClimbingStairs.java
+    │               ├── JobSequencing.java
+    │               ├── MinimumPlatforms.java
+    │               ├── HuffmanEncoding.java
+    │               ├── ActivitySelection.java
+    │               ├── MinCostConnectRopes.java
+    │               ├── KLargestElements.java
+    │               ├── MedianFinder.java
+    │               ├── MergeKSortedArrays.java
+    │               ├── MinCostConnectRopesHeap.java
+    │               ├── CountBits.java
+    │               ├── MissingNumber.java
+    │               ├── ReverseBits.java
+    │               ├── XorAllSubsets.java
+    │               ├── PowerOfTwo.java
+    │               ├── TrieNode.java
+    │               ├── Trie.java
+    │               ├── Autocomplete.java
+    │               └── LongestPrefixMatch.java
+    │
+    └── test/
+        └── java/
+            └── com/
+                └── algo/
+                    └── AllAlgorithmsTest.java
